@@ -22,6 +22,14 @@ export type Publication = {
 };
 export const publications: Publication[] = [
   {
+    id:'emotion',
+    title:'AI4PC-Howard University and BisonAI4PC at SemEval-2026 Task 2: Fine-Tuning DistilBERT, DeBERTa and ModernBERT for Valence–Arousal Prediction and Change Estimation',
+    authors:['Araj Shah','Utsav Shah','Saurav K. Aryal'],venue:'SemEval · ACL',year:'2026',
+    summary:'Lightweight language models for estimating emotional state and predicting change across longitudinal text.',
+    image:'/papers/emotion.webp',imageAlt:'Title and abstract excerpt from the official SemEval paper on longitudinal valence–arousal prediction.',
+    links:[{label:'Paper',href:'https://aclanthology.org/2026.semeval-1.89/'},{label:'PDF',href:'https://aclanthology.org/2026.semeval-1.89.pdf'},{label:'Code',href:'https://github.com/arajshah/semeval-2-emotion-dynamics'},{label:'BibTeX',href:'https://aclanthology.org/2026.semeval-1.89.bib'}],
+  },
+  {
     id: 'decodability-predictability-gap',
     title: 'The Decodability–Predictability Gap in Latent World Models',
     authors: ['Araj Shah', 'Sriniketh Vangaru', 'Om Nitin Patil', 'Karan Hanswadkar', 'Alp Guneri'],
@@ -50,14 +58,6 @@ export const publications: Publication[] = [
       { label: 'PDF', href: '/papers/control-relevant-physical-representations.pdf' },
       { label: 'Code', href: 'https://github.com/arajshah/physics-aware-wm' },
     ],
-  },
-  {
-    id:'emotion',
-    title:'AI4PC-Howard University and BisonAI4PC at SemEval-2026 Task 2: Fine-Tuning DistilBERT, DeBERTa and ModernBERT for Valence–Arousal Prediction and Change Estimation',
-    authors:['Araj Shah','Utsav Shah','Saurav K. Aryal'],venue:'SemEval · ACL',year:'2026',
-    summary:'Lightweight language models for estimating emotional state and predicting change across longitudinal text.',
-    image:'/papers/emotion.webp',imageAlt:'Title and abstract excerpt from the official SemEval paper on longitudinal valence–arousal prediction.',
-    links:[{label:'Paper',href:'https://aclanthology.org/2026.semeval-1.89/'},{label:'PDF',href:'https://aclanthology.org/2026.semeval-1.89.pdf'},{label:'Code',href:'https://github.com/arajshah/semeval-2-emotion-dynamics'},{label:'BibTeX',href:'https://aclanthology.org/2026.semeval-1.89.bib'}],
   },
   {
     id: 'mammography',
