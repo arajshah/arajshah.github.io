@@ -94,7 +94,7 @@ export default function Home() {
               My research lies at the intersection of <strong>reinforcement learning</strong>,{' '}
               <strong>representation learning</strong>, and <strong>planning under uncertainty</strong>,
               with applications to <strong>robot learning</strong>. I’m interested in how intelligent agents perceive and model
-              their environments, represent knowledge, adapt learned capabilities, and compose skills to solve unfamiliar problems.
+              their environments, represent knowledge, adapt learned capabilities, and compose skills to generalize to unfamiliar tasks.
             </p>
             <p>
               My current work focuses on state abstraction and memory under partial observability,
