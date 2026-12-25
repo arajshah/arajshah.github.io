@@ -1,3 +1,4 @@
+// Home page sections and content order.
 // Homepage layout and structured academic profile metadata.
 import Image from 'next/image';
 import { Header } from '@/components/Header';
