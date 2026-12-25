@@ -1,3 +1,4 @@
+// Sitemap entries for indexed pages.
 // Sitemap: the public site URL, or an empty sitemap when not public.
 import type {MetadataRoute} from 'next';
 import {siteUrl,isPublicSite} from '@/content/url';
