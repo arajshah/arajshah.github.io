@@ -1,4 +1,5 @@
 // Robots rules: allow all crawlers on the public site, disallow otherwise.
+// The sitemap is listed only on the public site.
 import type {MetadataRoute} from 'next';
 import {siteUrl,isPublicSite} from '@/content/url';
 export const dynamic = 'force-static';
