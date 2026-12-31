@@ -1,6 +1,7 @@
 // Home page sections and content order.
 // Homepage layout and structured academic profile metadata.
 // News, publications, experience, and honors come from the site content module.
+// The homepage includes structured profile data for search engines.
 import Image from 'next/image';
 import { Header } from '@/components/Header';
 import { NewsList } from '@/components/NewsList';
