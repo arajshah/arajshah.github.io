@@ -2,6 +2,7 @@
 // Root layout for the site: sets the page metadata and renders each page inside html and body.
 // Renders the child page content inside an English-language HTML document.
 // The metadata includes Open Graph and Twitter card fields.
+// The site title is set in the shared metadata.
 import type { Metadata } from 'next';
 import {profile} from '@/content/site';
 import {siteUrl,isPublicSite} from '@/content/url';
