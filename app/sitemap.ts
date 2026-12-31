@@ -1,5 +1,6 @@
 // Sitemap entries for indexed pages.
 // Sitemap: the public site URL, or an empty sitemap when not public.
+// The sitemap route is generated statically.
 import type {MetadataRoute} from 'next';
 import {siteUrl,isPublicSite} from '@/content/url';
 export const dynamic = 'force-static';
